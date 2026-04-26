@@ -1,0 +1,13 @@
+body {
+  background-image: url("fabee.png");
+  background-repeat: repeat;
+}
+
+h1 {
+    font-family: 'comic sans ms';
+    color: palevioletred
+}
+p{
+    font-family: 'comic sans ms';
+        color: greenyellow
+}
